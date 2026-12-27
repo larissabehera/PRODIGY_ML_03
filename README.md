@@ -1,5 +1,3 @@
-# PRODIGY_ML_03
-
 # Cats vs Dogs Classification with SVM
 
 Classifies cat and dog images using a Support Vector Machine (scikit-learn).
